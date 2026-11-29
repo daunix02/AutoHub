@@ -154,4 +154,4 @@ Wed 25	Dockerfile	Build working image
 Thu 26	Container operations	Run, inspect, troubleshoot
 Fri 27	Docker Hub	Push and pull image
 Sat 28	Ubuntu deployment	Container running on VM
-Sun 29	Final verification	End-to-end deployment
+Sun 29	Final verification	End-to-end deployment deployed and linkedin post uploaded
